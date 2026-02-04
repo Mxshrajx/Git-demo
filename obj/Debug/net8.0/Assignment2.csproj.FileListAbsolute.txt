@@ -1,0 +1,14 @@
+G:\Revature\Assignment2\Assignment2\bin\Debug\net8.0\Assignment2.exe
+G:\Revature\Assignment2\Assignment2\bin\Debug\net8.0\Assignment2.deps.json
+G:\Revature\Assignment2\Assignment2\bin\Debug\net8.0\Assignment2.runtimeconfig.json
+G:\Revature\Assignment2\Assignment2\bin\Debug\net8.0\Assignment2.dll
+G:\Revature\Assignment2\Assignment2\bin\Debug\net8.0\Assignment2.pdb
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.GeneratedMSBuildEditorConfig.editorconfig
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.AssemblyInfoInputs.cache
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.AssemblyInfo.cs
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.csproj.CoreCompileInputs.cache
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.dll
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\refint\Assignment2.dll
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.pdb
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\Assignment2.genruntimeconfig.cache
+G:\Revature\Assignment2\Assignment2\obj\Debug\net8.0\ref\Assignment2.dll
